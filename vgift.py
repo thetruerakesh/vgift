@@ -49,8 +49,8 @@ st.markdown(
 st.markdown(
 	"""
 	<div class="hero">
-	  <div class="eyebrow">A little date, a lot of love</div>
-	  <h1>Six months with you 💕</h1>
+	  <div class="eyebrow">A little date, boopfinity of love</div>
+	  <h1>Six months with wubby pup 💕</h1>
 	  <p>Here’s to our favorite kind of evening: just us.</p>
 	</div>
 	""",
@@ -62,8 +62,8 @@ st.markdown('<h2 class="section-title">Our evening together ✨</h2>', unsafe_al
 moments = [
 	("5:00 PM", "I’ll pick you up", "Your evening officially begins—dress code is black 🖤"),
 	("6:00 PM", "Dinner at Colletta’s", "Italian dinner and a lovely night out 🍝"),
-	("After dinner", "Jeni’s for dessert", "Brambleberry Crisp + Gooey Butter Cake. Excellent choices 🍦"),
-	("Then", "Back to my house", "The sweetest part is getting to spend the evening together 🏡"),
+	("After dinner", "Jeni’s for dessert", "Brambleberry Crisp + Gooey Butter Cake. Our favorite 🍦"),
+	("Then", "Back to my house", "The sweetest part is getting to spend the evening together and our cuddles 🏡"),
 ]
 
 for time, title, description in moments:
@@ -74,6 +74,6 @@ for time, title, description in moments:
 	)
 
 st.markdown(
-	'<div class="note">Happy six months, sweetheart. I’m really glad it’s you. 💌</div>',
+	'<div class="note">Happy six months, doo doo. I’m really glad it’s you. 💌</div>',
 	unsafe_allow_html=True,
 )
